@@ -1,0 +1,36 @@
+{
+  "name": "codepulse-runtime",
+  "displayName": "CodePulse Runtime",
+  "description": "Measure runtime and memory usage locally.",
+  "version": "0.0.4",
+  "publisher": "uroojk844",
+  "icon": "images/icon.png",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "license": "MIT",
+  "categories": [
+    "Visualization",
+    "Debuggers",
+    "Programming Languages"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "codepulse.measure",
+        "title": "CodePulse: Measure Runtime"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "node esbuild.js",
+    "watch": "node esbuild.js --watch"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.41",
+    "@types/vscode": "^1.90.0",
+    "esbuild": "^0.28.0",
+    "typescript": "^5.4.5"
+  }
+}
