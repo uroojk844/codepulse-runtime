@@ -4,6 +4,10 @@
   "description": "Measure runtime and memory usage locally.",
   "version": "0.0.4",
   "publisher": "uroojk844",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/uroojk844/codepulse-runtime"
+  },
   "icon": "images/icon.png",
   "engines": {
     "vscode": "^1.90.0"

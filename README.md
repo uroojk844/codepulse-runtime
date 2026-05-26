@@ -1,4 +1,4 @@
-# CodePulse
+# CodePulse Runtime
 
 Measure CPU and memory usage
 
@@ -10,7 +10,7 @@ Press `ctrl + shift + P` or Open `Command Palette` search for `CodePulse: Measur
 
 > `⚡70ms | 🧠 200KB`
 
-![Alt text](./images/stats.png)
+![Alt text](/images/stats.png)
 
 ### Supported Languages
 
